@@ -1,4 +1,4 @@
-# Hero image mapper
+## Hero image mapper
 To add MERE featured section "Hero image mapper" follow the next steps:
 1. In Customize theme go to Add Section
 2. Look for "Hero image mapper" section and select it
